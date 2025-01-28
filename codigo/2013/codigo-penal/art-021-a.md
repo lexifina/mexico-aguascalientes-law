@@ -5,8 +5,7 @@ II. Feminicidio;
 III. Aborto doloso y culposo;
 IV. Lesiones dolosas y culposas;
 V. Hostigamiento sexual;
-(REFORMADA, P.O. 12 DE ENERO DE 2026)
-VI. Abuso sexual;
+VI. Atentados al pudor;
 VII. Corrupción de menores e incapaces;
 VIII. Pornografía infantil o de incapaces;
 IX. Violación y Violación equiparada;
