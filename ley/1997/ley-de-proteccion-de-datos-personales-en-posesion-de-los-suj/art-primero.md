@@ -1,1 +1,0 @@
-ARTICULO PRIMERO.- La presente Ley entrará en vigor a los sesenta días hábiles después de su publicación en el Periódico Oficial del Estado.
