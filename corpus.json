@@ -1,0 +1,21 @@
+{
+ "corpus": "mx/aguascalientes/acts",
+ "path": "mexico/aguascalientes/acts",
+ "acts": 164,
+ "future_branch": "futuro",
+ "publisher": "Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx)",
+ "name": "Aguascalientes",
+ "code": "MX-AGU",
+ "language": "es",
+ "coverage": "164 acts, 1398 dated versions from 1917-09-10 to 2026-10-13",
+ "history": "in-force",
+ "history_from": "1917-09-10",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
